@@ -1,3 +1,7 @@
+"use client";
+
+import { motion } from "motion/react";
+import { containerVariants, itemVariants } from "../../animations/variants";
 import { barlow, poppins400, poppins500 } from "../../fonts";
 
 import {
@@ -86,74 +90,85 @@ const experiences: ExperienceEntry[] = [
 
 export default function Experience() {
   return (
-    <section className="min-h-dvh bg-[#0F0F13] py-30 border-y  px-[clamp(2.5rem,10vw,10rem)] border-zinc-400">
-      <h2
+    <motion.section
+      variants={containerVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.25 }}
+      className="min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400"
+    >
+      <motion.h2
+        variants={itemVariants}
         className={`${barlow.className} text-7xl sm:text-8xl uppercase text-white  md:text-9xl lg:text-[156px] mb-10 `}
       >
         experiência
-      </h2>
-      <Accordion
-        defaultValue={experiences[0] ? [`${experiences[0].company}-0`] : []}
-        className="border-t border-zinc-700"
-      >
-        {experiences.map((experience, index) => {
-          const value = `${experience.company}-${index}`;
+      </motion.h2>
+      <motion.div variants={containerVariants}>
+        <Accordion className="border-t border-zinc-700">
+          {experiences.map((experience, index) => {
+            const value = `${experience.company}-${index}`;
 
-          return (
-            <AccordionItem
-              key={value}
-              value={value}
-              className={"border-b border-zinc-700"}
-            >
-              <AccordionTrigger
-                className={`hover:bg-zinc-900 px-4 py-10 ${poppins400.className} items-center hover:rounded-none`}
-              >
-                <div className="w-full grid md:grid-cols-[0.3fr_0.5fr_0.5fr_0.2fr] text-base md:justify-center items-center text-zinc-400">
-                  <p className="hidden md:block">{experience.period}</p>
-                  <p className="text-2xl text-zinc-200">{experience.company}</p>
-                  <p className="text-zinc-200 text-lg">
-                    {experience.role} | {experience.techStack.join(" - ")}
-                  </p>
-                  {experience.badge && (
-                    <p className="hidden md:block justify-self-center border-2 py-1 px-3 rounded-2xl border-zinc-400">
-                      {experience.badge}
+            return (
+              <motion.div key={value} variants={itemVariants}>
+                <AccordionItem
+                  value={value}
+                  className={"border-b border-zinc-700"}
+                >
+                  <AccordionTrigger
+                    className={`hover:bg-zinc-900 px-4 py-10 ${poppins400.className} items-center hover:rounded-none`}
+                  >
+                    <div className="w-full grid md:grid-cols-[0.3fr_0.5fr_0.5fr_0.2fr] text-base md:justify-center items-center text-zinc-400">
+                      <p className="hidden md:block">{experience.period}</p>
+                      <p className="text-2xl text-zinc-200">
+                        {experience.company}
+                      </p>
+                      <p className="text-zinc-200 text-lg">
+                        {experience.role} | {experience.techStack.join(" - ")}
+                      </p>
+                      {experience.badge && (
+                        <p className="hidden md:block justify-self-center border-2 py-1 px-3 rounded-2xl border-zinc-400">
+                          {experience.badge}
+                        </p>
+                      )}
+                    </div>
+                  </AccordionTrigger>
+                  <AccordionContent
+                    className={`text-zinc-400 ${poppins400.className} px-4 `}
+                  >
+                    <div className="flex w-full gap-4 items-baseline text-xs md:hidden">
+                      <p className="md:hidden ">{experience.period}</p>
+                      <p className=" md:hidden border-2 py-1 px-3 rounded-2xl border-zinc-400">
+                        {experience.badge}
+                      </p>
+                    </div>
+                    <p className="mt-2 text-base text-zinc-400">
+                      {experience.content.description}
                     </p>
-                  )}
-                </div>
-              </AccordionTrigger>
-              <AccordionContent
-                className={`text-zinc-400 ${poppins400.className} px-4 `}
-              >
-                <div className="flex w-full gap-4 items-baseline text-xs md:hidden">
-                  <p className="md:hidden ">{experience.period}</p>
-                  <p className=" md:hidden border-2 py-1 px-3 rounded-2xl border-zinc-400">
-                    {experience.badge}
-                  </p>
-                </div>
-                <p className="mt-2 text-base text-zinc-400">
-                  {experience.content.description}
-                </p>
-                <h4 className="after:h-px after:content-[''] after:bg-zinc-700 text-zinc-500 text-sm uppercase after:flex-1 flex items-center gap-3 mt-6 mb-3">
-                  {experience.content.contributionsTitle}
-                </h4>
-                <ul className="list-inside list-[square] space-y-3 marker:text-fuchsia-600 mb-4">
-                  {experience.content.contributions.map((contribution) => (
-                    <li
-                      key={contribution.title}
-                      className="text-sm leading-[1.6]"
-                    >
-                      <span className={`${poppins500.className} text-zinc-300`}>
-                        {contribution.title}:{" "}
-                      </span>
-                      {contribution.description}
-                    </li>
-                  ))}
-                </ul>
-              </AccordionContent>
-            </AccordionItem>
-          );
-        })}
-      </Accordion>
-    </section>
+                    <h4 className="after:h-px after:content-[''] after:bg-zinc-700 text-zinc-500 text-sm uppercase after:flex-1 flex items-center gap-3 mt-6 mb-3">
+                      {experience.content.contributionsTitle}
+                    </h4>
+                    <ul className="list-inside list-[square] space-y-3 marker:text-fuchsia-600 mb-4">
+                      {experience.content.contributions.map((contribution) => (
+                        <li
+                          key={contribution.title}
+                          className="text-sm leading-[1.6]"
+                        >
+                          <span
+                            className={`${poppins500.className} text-zinc-300`}
+                          >
+                            {contribution.title}:{" "}
+                          </span>
+                          {contribution.description}
+                        </li>
+                      ))}
+                    </ul>
+                  </AccordionContent>
+                </AccordionItem>
+              </motion.div>
+            );
+          })}
+        </Accordion>
+      </motion.div>
+    </motion.section>
   );
 }
