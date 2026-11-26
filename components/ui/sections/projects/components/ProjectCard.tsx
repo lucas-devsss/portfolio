@@ -32,8 +32,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   );
 
   return (
-    <Card className="mx-auto w-full rounded-none border border-zinc-800 bg-[#0f0f13] pt-9 transition-colors px-5 hover:bg-white/2 grid">
-      <CardHeader>
+    <Card className="mx-auto w-full rounded-none border border-zinc-800 bg-[#0f0f13] pt-9 transition-colors px-5 hover:bg-white/2 flex flex-col justify-between">
+      <CardHeader className="flex flex-col h-full">
         {project.image ? (
           <Image
             src={project.image}
@@ -65,7 +65,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.description}
         </CardDescription>
 
-        <div className="flex flex-wrap gap-x-2 gap-y-3 ">
+        <div className="flex flex-wrap gap-x-2 gap-y-3 mt-auto ">
           {project.techs.map((tech) => (
             <Badge
               key={tech}
@@ -78,7 +78,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       </CardHeader>
 
       {links.length > 0 && (
-        <CardFooter className="flex gap-4 min-h-11 items-center rounded-none border-t-zinc-800 bg-transparent py-6 self-end">
+        <CardFooter className="flex gap-4 min-h-11 items-center rounded-none border-t-zinc-800 bg-transparent py-6 ">
           {links.map(({ label, href }) => (
             <a
               key={label}
