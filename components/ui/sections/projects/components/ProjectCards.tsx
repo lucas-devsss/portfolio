@@ -1,3 +1,5 @@
+import { motion } from "motion/react";
+import { containerVariants, itemVariants } from "../../../animations/variants";
 import ProjectCard, { Project } from "./ProjectCard";
 
 const projects: Project[] = [
@@ -50,10 +52,19 @@ const projects: Project[] = [
 
 export default function ProjectCards() {
   return (
-    <div className="grid grid-cols-1 justify-center sm:grid-cols-2 lg:grid-cols-3">
+    <motion.div
+      variants={containerVariants}
+      className="grid grid-cols-1 justify-center sm:grid-cols-2 lg:grid-cols-3"
+    >
       {projects.map((project) => (
-        <ProjectCard key={project.name} project={project} />
+        <motion.div
+          key={project.name}
+          variants={itemVariants}
+          className="h-full"
+        >
+          <ProjectCard project={project} />
+        </motion.div>
       ))}
-    </div>
+    </motion.div>
   );
 }

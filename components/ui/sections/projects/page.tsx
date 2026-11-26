@@ -1,29 +1,27 @@
-import { barlow, poppins300, poppins400 } from "../../fonts";
-import vaultis from "/vaultis.png";
-import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardAction,
-  CardDescription,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { ArrowUpRight } from "lucide-react";
-import Image from "next/image";
-import { Badge } from "../../badge";
+"use client";
+
+import { motion } from "motion/react";
+import { containerVariants, itemVariants } from "../../animations/variants";
+import { barlow } from "../../fonts";
 import ProjectCards from "./components/ProjectCards";
 
 export default function Projects() {
   return (
-    <section className="min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400">
-      <h2
+    <motion.section
+      variants={containerVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+      className="min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400"
+    >
+      <motion.h2
+        variants={itemVariants}
         className={`${barlow.className} text-7xl sm:text-8xl uppercase text-white  md:text-9xl lg:text-[156px] mb-10 `}
       >
         Projetos
-      </h2>
+      </motion.h2>
 
       <ProjectCards />
-    </section>
+    </motion.section>
   );
 }

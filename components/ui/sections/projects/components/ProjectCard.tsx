@@ -32,7 +32,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   );
 
   return (
-    <Card className="mx-auto w-full rounded-none border border-zinc-800 bg-[#0f0f13] pt-9 transition-colors px-5 hover:bg-white/2 flex flex-col justify-between">
+    <Card className="mx-auto h-full w-full rounded-none border border-zinc-800 bg-[#0f0f13] pt-9 transition-colors px-5 hover:bg-white/2 flex flex-col justify-between">
       <CardHeader className="flex flex-col h-full">
         {project.image ? (
           <Image
