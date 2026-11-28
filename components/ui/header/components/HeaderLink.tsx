@@ -1,4 +1,4 @@
-import { poppins300, poppins400 } from "../../fonts";
+import { poppins400 } from "../../fonts";
 
 interface HeaderLinkProps {
   href: string;

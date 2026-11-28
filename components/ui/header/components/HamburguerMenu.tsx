@@ -17,6 +17,7 @@ export default function HamburguerMenu() {
   return (
     <Sheet>
       <SheetTrigger
+        aria-label="Abrir menu de navegação"
         render={
           <Button
             variant="ghost"
@@ -40,7 +41,7 @@ export default function HamburguerMenu() {
               >
                 <a
                   href="#hero"
-                  className={`${barlow.className} justify-self-start text-2xl tracking-wide text-black text-zinc-100`}
+                  className={`${barlow.className} justify-self-start text-2xl tracking-wide text-zinc-100`}
                 >
                   CA
                   <span className="ml-0.5 inline-block size-[0.2em] bg-purple-700" />
@@ -49,7 +50,10 @@ export default function HamburguerMenu() {
             }
           />
 
-          <SheetClose className="flex items-center text-zinc-100 cursor-pointer">
+          <SheetClose
+            aria-label="Fechar menu de navegação"
+            className="flex items-center text-zinc-100 cursor-pointer"
+          >
             <IconX strokeWidth={2.5} size={28} />
           </SheetClose>
         </SheetHeader>
