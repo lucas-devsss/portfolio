@@ -13,7 +13,7 @@ export default function Projects() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
-      className="scroll-mt-17 min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400"
+      className="scroll-mt-17 min-h-dvh border-b border-zinc-700 bg-[#0F0F13] py-30 px-[clamp(2.5rem,10vw,10rem)]"
     >
       <motion.h2
         variants={itemVariants}
