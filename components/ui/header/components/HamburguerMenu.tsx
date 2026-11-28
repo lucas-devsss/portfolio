@@ -7,9 +7,10 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
-import { poppins500 } from "../../fonts";
+import { barlow, poppins500 } from "../../fonts";
 import MenuLink from "./MenuLink";
-import { ArrowUpRight, X } from "lucide-react";
+import { headerNavigationLinks } from "../navigation";
+import { ArrowUpRight } from "lucide-react";
 import { IconMenu2, IconX } from "@tabler/icons-react";
 
 export default function HamburguerMenu() {
@@ -17,35 +18,56 @@ export default function HamburguerMenu() {
     <Sheet>
       <SheetTrigger
         render={
-          <Button variant="outline">
-            <IconMenu2 />
+          <Button
+            variant="ghost"
+            size="icon"
+            className=" dark:text-zinc-100 dark:shadow-none cursor-pointer"
+          >
+            <IconMenu2 strokeWidth={2.5} size={28} />
           </Button>
         }
       />
       <SheetContent
-        className={"min-h-dvh"}
+        className={"min-h-dvh bg-[#0F0F13] text-zinc-100"}
         side={"top"}
         showCloseButton={false}
       >
-        <SheetHeader className="flex flex-row justify-between border-b py-7  px-13">
-          <SheetTitle className={`${poppins500.className}`}>CA.</SheetTitle>
-          <SheetClose>
-            <IconX stroke={2} />
+        <SheetHeader className="flex flex-row justify-between h-17 border-b border-zinc-800 px-10 ">
+          <SheetClose
+            render={
+              <SheetTitle
+                className={`${barlow.className} text-2xl tracking-wide text-zinc-100`}
+              >
+                <a
+                  href="#hero"
+                  className={`${barlow.className} justify-self-start text-2xl tracking-wide text-black text-zinc-100`}
+                >
+                  CA
+                  <span className="ml-0.5 inline-block size-[0.2em] bg-purple-700" />
+                </a>
+              </SheetTitle>
+            }
+          />
+
+          <SheetClose className="flex items-center text-zinc-100 cursor-pointer">
+            <IconX strokeWidth={2.5} size={28} />
           </SheetClose>
         </SheetHeader>
 
         <nav>
           <ul className=" mt-10 flex flex-col gap-4 justify-center items-center">
-            <MenuLink href="#about-me" name="Sobre" />
-            <MenuLink href="#experience" name="Experiência" />
-            <MenuLink href="#projects" name="Projetos" />
-            <MenuLink href="#contact" name="Contato" />
+            {headerNavigationLinks.map((link) => (
+              <SheetClose
+                key={link.href}
+                render={<MenuLink href={link.href} name={link.menuName} />}
+              />
+            ))}
           </ul>
         </nav>
 
         <a
-          href="#contato"
-          className={`${poppins500.className}  mx-auto mt-12 text-[20px]  group flex items-center justify-center gap-2 rounded-full bg-[#0F0F13] px-12 py-6 text-white shadow-[0_8px_20px_rgba(15,15,19,0.18)] transition-all hover:opacity-80 active:opacity-70 active:scale-95 duration-150`}
+          href="#contact"
+          className={`${poppins500.className} group mx-auto mt-12 flex items-center justify-center gap-2 rounded-full border-2 border-zinc-500 px-12 py-6 text-[20px] text-zinc-300 transition-all duration-150 hover:border-purple-700 hover:text-white active:scale-95`}
         >
           Vamos conversar
           <ArrowUpRight

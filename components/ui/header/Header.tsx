@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import HeaderLink from "./components/HeaderLink";
 import { barlow, poppins500 } from "../fonts";
 import HamburguerMenu from "./components/HamburguerMenu";
+import { headerNavigationLinks } from "./navigation";
 import { useEffect, useState } from "react";
 import { motion, useScroll, useMotionValueEvent } from "motion/react";
 
@@ -49,9 +50,9 @@ export default function Header() {
         opacity: hidden ? 0 : 1,
       }}
       transition={{ duration: 0.3, ease: "easeInOut" }}
-      className={`fixed inset-x-0 top-0 z-20 grid h-17 grid-cols-[1fr_auto_1fr] items-center
+      className={`fixed inset-x-0 top-0 z-20 grid h-17 grid-cols-2 lg:grid-cols-[1fr_auto_1fr] items-center
     border-b border-[#26262e] bg-white dark:bg-[#0b0b0f]/70 px-10 backdrop-blur-[14px]
-    transition-colors duration-300 ${isDark ? "dark" : ""}`}
+    transition-colors duration-300 ${isDark ? "dark" : ""} `}
     >
       <a
         href="#hero"
@@ -63,14 +64,13 @@ export default function Header() {
       <div className="hidden lg:contents">
         <nav className="">
           <ul className="flex gap-10 justify-self-center ">
-            <HeaderLink href="#about-me" name="Sobre mim" />
-            <HeaderLink href="#experience" name="Experiência" />
-            <HeaderLink href="#projects" name="Projetos" />
-            <HeaderLink href="#contact" name="Contato" />
+            {headerNavigationLinks.map((link) => (
+              <HeaderLink key={link.href} href={link.href} name={link.name} />
+            ))}
           </ul>
         </nav>
         <a
-          href="#contato"
+          href="#contact"
           className={`${poppins500.className} group flex justify-self-end items-center gap-2 rounded-full bg-[#0F0F13] border-2 dark:border-zinc-500 dark:text-zinc-300 dark:hover:opacity-100 dark:hover:border-purple-700 dark:hover:text-white px-6 py-3 text-sm text-[#F7F7F7] shadow-[0_8px_20px_rgba(15,15,19,0.18)] transition-all hover:opacity-80 active:opacity-70 active:scale-95 duration-150`}
         >
           Vamos conversar
@@ -81,7 +81,7 @@ export default function Header() {
           />
         </a>
       </div>
-      <div className="lg:hidden">
+      <div className="justify-self-end lg:hidden">
         <HamburguerMenu />
       </div>
     </motion.header>

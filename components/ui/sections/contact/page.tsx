@@ -8,11 +8,12 @@ import SocialLinks from "./components/SocialLinks";
 export default function Contact() {
   return (
     <motion.section
+      id="contact"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}
-      className="bg-[#0F0F13] px-[clamp(2.5rem,10vw,10rem)] py-30 flex justify-center flex-col items-center"
+      className="scroll-mt-17 bg-[#0F0F13] px-[clamp(2.5rem,10vw,10rem)] py-30 flex justify-center flex-col items-center"
     >
       <motion.h2
         variants={itemVariants}

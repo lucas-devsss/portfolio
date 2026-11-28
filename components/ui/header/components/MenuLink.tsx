@@ -5,12 +5,13 @@ interface MenuLinkProps {
   name: string;
 }
 
-export default function MenuLink({ href, name }: MenuLinkProps) {
+export default function MenuLink({ href, name, ...props }: MenuLinkProps) {
   return (
     <li>
       <a
         href={href}
-        className={`${barlow.className} text-7xl sm:text-8xl uppercase hover:opacity-80 duration-150`}
+        className={`${barlow.className} text-7xl sm:text-8xl uppercase text-white hover:opacity-80 duration-150`}
+        {...props}
       >
         {name}
       </a>

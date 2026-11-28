@@ -91,11 +91,12 @@ const experiences: ExperienceEntry[] = [
 export default function Experience() {
   return (
     <motion.section
+      id="experience"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}
-      className="min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400"
+      className="scroll-mt-17 min-h-dvh bg-[#0F0F13] py-30 border-y px-[clamp(2.5rem,10vw,10rem)] border-zinc-400"
     >
       <motion.h2
         variants={itemVariants}
