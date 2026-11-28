@@ -7,7 +7,7 @@ import SkillsList from "./components/SkillsList";
 
 export default function AboutMe() {
   return (
-    <section className="bg-[#0F0F13] px-[clamp(2.5rem,10vw,10rem)] py-30">
+    <section className="bg-[#0F0F13] dark px-[clamp(2.5rem,10vw,10rem)] py-30">
       <div className="grid items-end md:grid-cols-[0.7fr_1fr] gap-y-10 pb-15">
         <motion.div
           variants={containerVariants}

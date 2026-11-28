@@ -11,6 +11,7 @@ export default function Hero() {
       variants={containerVariants}
       initial="hidden"
       animate="visible"
+      id="hero"
       className="min-h-dvh flex items-center flex-col leading-44 justify-center px-2 gap-10"
     >
       <div>
