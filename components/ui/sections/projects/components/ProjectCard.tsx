@@ -89,7 +89,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             >
               {label}
               <ArrowUpRight
-                className="text-violet-600 duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                className="text-purple-700 duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 size={12}
                 strokeWidth={2.5}
               />

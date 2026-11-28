@@ -17,7 +17,7 @@ export default function Contact() {
     >
       <motion.h2
         variants={itemVariants}
-        className={`uppercase ${barlow.className} text-center text-8xl uppercase text-white  md:text-9xl  flex gap-8 `}
+        className={`uppercase ${barlow.className} text-center text-7xl  uppercase text-white  md:text-9xl  flex gap-8 `}
       >
         vamos conversar
       </motion.h2>

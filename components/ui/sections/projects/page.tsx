@@ -17,9 +17,10 @@ export default function Projects() {
     >
       <motion.h2
         variants={itemVariants}
-        className={`${barlow.className} text-7xl sm:text-8xl uppercase text-white  md:text-9xl lg:text-[156px] mb-10 `}
+        className={`${barlow.className} mb-10 flex items-end gap-2 text-7xl uppercase text-white sm:text-8xl md:text-9xl lg:text-[156px]`}
       >
         Projetos
+        <span aria-hidden="true" className="mb-4 size-4 bg-purple-700" />
       </motion.h2>
 
       <ProjectCards />

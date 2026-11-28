@@ -5,7 +5,7 @@ import HeaderLink from "./components/HeaderLink";
 import { barlow, poppins500 } from "../fonts";
 import HamburguerMenu from "./components/HamburguerMenu";
 import { headerNavigationLinks } from "./navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useMotionValueEvent } from "motion/react";
 
 export default function Header() {
@@ -13,8 +13,14 @@ export default function Header() {
 
   const { scrollY } = useScroll();
   const [hidden, setHidden] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
 
   useMotionValueEvent(scrollY, "change", (current) => {
+    if (headerRef.current?.contains(document.activeElement)) {
+      setHidden(false);
+      return;
+    }
+
     const previous = scrollY.getPrevious() ?? 0;
     if (current > previous && current > 150) {
       setHidden(true);
@@ -45,6 +51,8 @@ export default function Header() {
 
   return (
     <motion.header
+      ref={headerRef}
+      onFocusCapture={() => setHidden(false)}
       animate={{
         y: hidden ? -140 : 0,
         opacity: hidden ? 0 : 1,

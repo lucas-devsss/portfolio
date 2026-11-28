@@ -24,7 +24,7 @@ export default function SocialLink({ name, href, icon }: SocialLinkProps) {
       </span>
       <ArrowUpRight
         aria-hidden="true"
-        className="text-violet-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
+        className="text-purple-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
         size={18}
       />
     </a>

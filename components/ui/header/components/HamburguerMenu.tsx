@@ -64,18 +64,21 @@ export default function HamburguerMenu() {
             ))}
           </ul>
         </nav>
-
-        <a
-          href="#contact"
-          className={`${poppins500.className} group mx-auto mt-12 flex items-center justify-center gap-2 rounded-full border-2 border-zinc-500 px-12 py-6 text-[20px] text-zinc-300 transition-all duration-150 hover:border-purple-700 hover:text-white active:scale-95`}
-        >
-          Vamos conversar
-          <ArrowUpRight
-            className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
-            size={28}
-            strokeWidth={2.5}
-          />
-        </a>
+        <SheetClose
+          render={
+            <a
+              href="#contact"
+              className={`${poppins500.className} group mx-auto mt-12 flex items-center justify-center gap-2 rounded-full border-2 border-zinc-500 px-12 py-6 text-[20px] text-zinc-300 transition-all duration-150 hover:border-purple-700 hover:text-white active:scale-95`}
+            >
+              Vamos conversar
+              <ArrowUpRight
+                className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
+                size={28}
+                strokeWidth={2.5}
+              />
+            </a>
+          }
+        />
       </SheetContent>
     </Sheet>
   );

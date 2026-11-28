@@ -100,9 +100,10 @@ export default function Experience() {
     >
       <motion.h2
         variants={itemVariants}
-        className={`${barlow.className} text-7xl sm:text-8xl uppercase text-white  md:text-9xl lg:text-[156px] mb-10 `}
+        className={`${barlow.className} mb-10 flex items-end gap-2 text-7xl uppercase text-white sm:text-8xl md:text-9xl lg:text-[156px]`}
       >
         experiência
+        <span aria-hidden="true" className="mb-4 size-4 bg-purple-700" />
       </motion.h2>
       <motion.div variants={containerVariants}>
         <Accordion className="border-t border-zinc-700">
@@ -148,7 +149,7 @@ export default function Experience() {
                     <h4 className="after:h-px after:content-[''] after:bg-zinc-700 text-zinc-500 text-sm uppercase after:flex-1 flex items-center gap-3 mt-6 mb-3">
                       {experience.content.contributionsTitle}
                     </h4>
-                    <ul className="list-inside list-[square] space-y-3 marker:text-fuchsia-600 mb-4">
+                    <ul className="list-inside list-[square] space-y-3 marker:text-purple-700 mb-4">
                       {experience.content.contributions.map((contribution) => (
                         <li
                           key={contribution.title}
