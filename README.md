@@ -35,9 +35,9 @@ This is the portfolio I'm building to present my work as a frontend developer. I
 - [x] Hero
 - [x] About me
 - [x] Skills
-- [ ] Experience
-- [ ] Projects
-- [ ] Contact
+- [x] Experience
+- [x] Projects
+- [x] Contact
 - [ ] Services
 
 ## Getting Started
@@ -56,28 +56,29 @@ pnpm run dev
 
 Then open [http://localhost:3000](http://localhost:3000).
 
-
 ## Roadmap
 
 ### Core Development
-- [ ] Finish all sections
-- [ ] Make the website fully responsive
-- [ ] Improve accessibility
+
+- [x] Finish all sections
+- [x] Make the website fully responsive
+- [x] Improve accessibility
 - [ ] Deploy the website and add the live link here
 
 ### Features & Improvements
+
 - [ ] Add a Services page
 - [ ] Implement internationalization (Portuguese and English)
 - [ ] Refine animations and visual details
 
 ### SEO & Performance
+
 - [ ] Configure metadata and Open Graph tags
 - [ ] Generate a sitemap
 - [ ] Configure `robots.txt`
 - [ ] Set up Google Search Console
 - [ ] Integrate website analytics
 - [ ] Review performance and image optimization
-
 
 ## Author
 
