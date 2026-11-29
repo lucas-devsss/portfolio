@@ -13,6 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://lucas-devsss.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   title: "Caio Lucas | Desenvolvedor Front-end",
   description:
     "Sou Caio Lucas, desenvolvedor front-end. Conheça meus projetos, experiências e habilidades com React, Next.js e TypeScript.",
