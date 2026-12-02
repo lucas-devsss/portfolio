@@ -12,5 +12,25 @@
   "Home": {
     "title": "Caio Lucas",
     "role": "frontend developer"
+  },
+  "AboutMe": {
+    "title": {
+      "about": "About",
+      "me": "me"
+    },
+    "text": {
+      "work": "work",
+      "paragraph1": "I'm a Software Engineering student and Frontend Developer. I mainly work with React, Next.js, and TypeScript, building projects and continuously improving my skills in web application development.",
+      "paragraph2": "I'm also part of Anthem, a volunteer career guidance project developed by a scrum team. I contribute to its frontend development and have the opportunity to collaborate with other developers and different teams, work with integrations, and experience the challenges that come with building a project together.",
+      "beyondWork": "beyond work",
+      "paragraph3": "But there's a lot more to me beyond coding! I love drawing, watching anime, playing games, and listening to international music. I also have a creative side: I enjoy reimagining stories I follow and even creating my own.",
+      "paragraph4": "My Christian faith is also an important part of who I am and how I see life. Besides that, I study English, work out at the gym, and sometimes come up with a new project just to keep my mind busy. Basically, I'm always trying to learn something new or discover another interest along the way."
+    },
+    "skillsLabels": {
+      "languages": "languages",
+      "libraries": "libraries",
+      "frameworks": "frameworks",
+      "tools": "tools"
+    }
   }
 }
