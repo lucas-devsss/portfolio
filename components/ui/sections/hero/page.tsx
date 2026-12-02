@@ -26,8 +26,20 @@ export default function Hero() {
           </span>
 
           <span className="flex flex-wrap justify-center items-center gap-x-[0.25em] text-[clamp(3rem,6.1vw,6.9375rem)] leading-[0.95] text-zinc-800">
-            <span className="text-purple-700">{t("role").split(" ")[0]}</span>
-            <span>{t("role").split(" ")[1]}</span>
+            <span
+              className={
+                t("role").split(" ")[0] === "frontend" ? "text-purple-700" : ""
+              }
+            >
+              {t("role").split(" ")[0]}
+            </span>
+            <span
+              className={
+                t("role").split(" ")[1] === "frontend" ? "text-purple-700" : ""
+              }
+            >
+              {t("role").split(" ")[1]}
+            </span>
           </span>
         </motion.h1>
       </div>
