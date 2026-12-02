@@ -7,6 +7,8 @@ import HamburguerMenu from "./components/HamburguerMenu";
 import { headerNavigationLinks } from "./navigation";
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useMotionValueEvent } from "motion/react";
+import { LanguageSwitcher } from "./components/i18nButton";
+import { useTranslations } from "next-intl";
 
 export default function Header() {
   const [isDark, setIsDark] = useState(false);
@@ -14,6 +16,7 @@ export default function Header() {
   const { scrollY } = useScroll();
   const [hidden, setHidden] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const t = useTranslations("Header");
 
   useMotionValueEvent(scrollY, "change", (current) => {
     if (headerRef.current?.contains(document.activeElement)) {
@@ -73,23 +76,32 @@ export default function Header() {
         <nav className="">
           <ul className="flex gap-10 justify-self-center ">
             {headerNavigationLinks.map((link) => (
-              <HeaderLink key={link.href} href={link.href} name={link.name} />
+              <HeaderLink
+                key={link.href}
+                href={link.href}
+                name={t(link.labelKey)}
+              />
             ))}
           </ul>
         </nav>
-        <a
-          href="#contact"
-          className={`${poppins500.className} group flex justify-self-end items-center gap-2 rounded-full bg-[#0F0F13] border-2 dark:border-zinc-500 dark:text-zinc-300 dark:hover:opacity-100 dark:hover:border-purple-700 dark:hover:text-white px-6 py-3 text-sm text-[#F7F7F7] shadow-[0_8px_20px_rgba(15,15,19,0.18)] transition-all hover:opacity-80 active:opacity-70 active:scale-95 duration-150`}
-        >
-          Vamos conversar
-          <ArrowUpRight
-            className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
-            size={14}
-            strokeWidth={2.5}
-          />
-        </a>
+        <div className="flex justify-self-end gap-3">
+          <LanguageSwitcher />
+
+          <a
+            href="#contact"
+            className={`${poppins500.className} group flex items-center gap-2 rounded-full bg-[#0F0F13] border-2 dark:border-zinc-500 dark:text-zinc-300 dark:hover:opacity-100 dark:hover:border-purple-700 dark:hover:text-white px-6 py-3 text-sm text-[#F7F7F7] shadow-[0_8px_20px_rgba(15,15,19,0.18)] transition-all hover:opacity-80 active:opacity-70 active:scale-95 duration-150`}
+          >
+            {t("contact")}
+            <ArrowUpRight
+              className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 duration-150"
+              size={14}
+              strokeWidth={2.5}
+            />
+          </a>
+        </div>
       </div>
-      <div className="justify-self-end lg:hidden">
+      <div className="justify-self-end lg:hidden flex items-center gap-4">
+        <LanguageSwitcher />
         <HamburguerMenu />
       </div>
     </motion.header>
