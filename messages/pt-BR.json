@@ -1,0 +1,16 @@
+{
+  "Header": {
+    "links": {
+      "aboutMe": "Sobre mim",
+      "about": "Sobre",
+      "experience": "Experiência",
+      "projects": "Projetos",
+      "contact": "Contato"
+    },
+    "contact": "Vamos conversar"
+  },
+  "Home": {
+    "title": "Caio Lucas",
+    "role": "desenvolvedor frontend"
+  }
+}
