@@ -1,49 +1,45 @@
 import { motion } from "motion/react";
 import { containerVariants, itemVariants } from "../../../animations/variants";
 import ProjectCard, { Project } from "./ProjectCard";
+import { useTranslations } from "next-intl";
 
 const projects: Project[] = [
   {
+    id: "vaultis",
     name: "Vaultis",
     image: "/vaultis1.png",
-    description:
-      "SPA que consome a Akabab Superhero API para listar 731 personagens, com catálogo paginado, busca em tempo real, páginas de detalhe e um sistema de recrutamento de equipe.",
     techs: ["React", "TypeScript", "React Router", "Tailwind CSS"],
     preview: "https://vaultis-mu.vercel.app/",
     repository: "https://github.com/lucas-devsss/Vaultis",
   },
   {
+    id: "devtree",
     name: "Devtree",
     image: "/devtree.png",
-    description:
-      "Vitrine pessoal de uma página com foto, bio e links sociais. Tem modo claro e escuro com persistência via localStorage, identidade visual própria e layout totalmente responsivo.",
     techs: ["React", "TypeScript", "Tailwind CSS"],
     preview: "https://devtrees.vercel.app/",
     repository: "https://github.com/lucas-devsss/devtree",
   },
   {
+    id: "auraList",
     name: "Aura List",
     image: "/aura-list.png",
-    description:
-      "Aplicação web para organizar tarefas diárias: adicionar, editar, excluir e concluir, classificar por dificuldade e filtrar por status. Salva automaticamente via localStorage, com interface minimalista, escura e responsiva.",
     techs: ["React", "TypeScript", "CSS"],
     preview: "https://aura-list-v2.vercel.app/",
     repository: "https://github.com/lucas-devsss/aura-list-v2",
   },
   {
+    id: "barberClub",
     name: "Barber Club",
     image: "/barber-club.png",
-    description:
-      "Landing page exemplar para barbearia, feita para apresentar a clientes, com design e código meus. Reúne serviços, equipe, depoimentos e contato numa interface limpa e responsiva.",
     techs: ["HTML", "CSS", "JavaScript"],
     preview: "https://barber-club-eight.vercel.app/",
     repository: "https://github.com/lucas-devsss/barber-club",
   },
   {
+    id: "projetoCamila",
     name: "Projeto Camila",
     image: "/camila.png",
-    description:
-      "Meu primeiro projeto: uma landing page criada para simular um cenário real de portfólio web, praticando HTML semântico e CSS com Flexbox.",
     techs: ["HTML", "CSS"],
     preview: "https://projetocamila.vercel.app/",
     repository: "https://github.com/lucas-devsss/projeto-camila",
@@ -51,6 +47,8 @@ const projects: Project[] = [
 ];
 
 export default function ProjectCards() {
+  const t = useTranslations("Projects");
+
   return (
     <motion.div
       variants={containerVariants}
@@ -62,7 +60,7 @@ export default function ProjectCards() {
           variants={itemVariants}
           className="h-full"
         >
-          <ProjectCard project={project} />
+          <ProjectCard project={project} description={t(`items.${project.id}`)} />
         </motion.div>
       ))}
     </motion.div>

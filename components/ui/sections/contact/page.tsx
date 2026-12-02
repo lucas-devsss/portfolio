@@ -4,8 +4,11 @@ import { motion } from "motion/react";
 import { containerVariants, itemVariants } from "../../animations/variants";
 import { barlow, poppins400 } from "../../fonts";
 import SocialLinks from "./components/SocialLinks";
+import { useTranslations } from "next-intl";
 
 export default function Contact() {
+  const t = useTranslations("Contact");
+
   return (
     <motion.section
       id="contact"
@@ -19,13 +22,13 @@ export default function Contact() {
         variants={itemVariants}
         className={`uppercase ${barlow.className} text-center text-7xl  uppercase text-white  md:text-9xl  flex gap-8 `}
       >
-        vamos conversar
+        {t("title")}
       </motion.h2>
       <motion.p
         variants={itemVariants}
         className={`leading-[1.6] text-zinc-300 ${poppins400.className} mt-3`}
       >
-        Fale comigo ou acompanhe minhas redes sociais
+        {t("description")}
       </motion.p>
       <SocialLinks />
     </motion.section>

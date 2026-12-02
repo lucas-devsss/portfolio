@@ -20,7 +20,7 @@ export default function HamburguerMenu() {
   return (
     <Sheet>
       <SheetTrigger
-        aria-label="Abrir menu de navegação"
+        aria-label={t("openMenu")}
         render={
           <Button
             variant="ghost"
@@ -54,7 +54,7 @@ export default function HamburguerMenu() {
           />
 
           <SheetClose
-            aria-label="Fechar menu de navegação"
+            aria-label={t("closeMenu")}
             className="flex items-center text-zinc-100 cursor-pointer"
           >
             <IconX strokeWidth={2.5} size={28} />

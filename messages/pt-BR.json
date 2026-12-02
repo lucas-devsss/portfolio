@@ -1,4 +1,8 @@
 {
+  "Metadata": {
+    "title": "Caio Lucas | Desenvolvedor Front-end",
+    "description": "Sou Caio Lucas, desenvolvedor front-end. Conheça meus projetos, experiências e habilidades com React, Next.js e TypeScript."
+  },
   "Header": {
     "links": {
       "aboutMe": "Sobre mim",
@@ -7,7 +11,9 @@
       "projects": "Projetos",
       "contact": "Contato"
     },
-    "contact": "Vamos conversar"
+    "contact": "Vamos conversar",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação"
   },
   "Home": {
     "title": "Caio Lucas",
@@ -32,5 +38,70 @@
       "frameworks": "frameworks",
       "tools": "ferramentas"
     }
+  },
+  "Experience": {
+    "title": "Experiência",
+    "entries": {
+      "anthem": {
+        "role": "Desenvolvedor Front-end",
+        "period": "Set 2026 - Atual",
+        "badge": "Voluntário",
+        "description": "Quando o vínculo com o Pipoca Ágil terminou, o time continuou unido e decidiu criar um projeto próprio: uma plataforma de orientação de carreira, que ajuda as pessoas a definir objetivos, fazer transições e encontrar oportunidades alinhadas ao seu perfil. Sigo no frontend, trabalhando em equipe com scrum.",
+        "contributionsTitle": "Contribuições e aprendizados",
+        "contributions": {
+          "architecture": {
+            "title": "Arquitetura por features",
+            "description": "Precisei pensar em como organizar um projeto em Next.js para ser fácil de navegar, mesmo para quem está começando, e ainda escalar com o tempo. Estruturei o frontend por features com esse objetivo."
+          },
+          "screensForms": {
+            "title": "Telas e formulários",
+            "description": "Desenvolvi as telas de Home, Cadastro e Login, com validação feita com React Hook Form e Zod."
+          },
+          "apiErrors": {
+            "title": "Erros da API",
+            "description": "Na integração com o backend, aprendi onde interceptar os erros que ele devolve e criei uma camada entre a interface e a lógica, para que cada parte cuide de uma coisa só."
+          }
+        }
+      },
+      "pipocaAgil": {
+        "role": "Desenvolvedor Front-end",
+        "period": "Abr 2026 - Set 2026",
+        "badge": "Voluntário",
+        "description": "Entrei num time scrum que já trabalhava numa plataforma de trilhas de conhecimento para os diferentes papéis do Scrum. O contraste com meus projetos pessoais, onde eu decido tudo, foi grande: um código com anos de história que eu não escrevi, e pessoas de outras áreas no processo.",
+        "contributionsTitle": "Contribuições e aprendizados",
+        "contributions": {
+          "angular": {
+            "title": "Angular em poucas semanas",
+            "description": "Aprendi os fundamentos aproveitando o que já conhecia de React."
+          },
+          "authenticationSecurity": {
+            "title": "Autenticação e segurança",
+            "description": "Percebi que as mensagens de erro do login diziam exatamente quais campos estavam errados, o que abria brecha para descobrir se um usuário existia. Levei isso ao time, defendi mensagens genéricas e a mudança foi adotada. Também desenvolvi o logout, estudando como funciona a autenticação baseada em tokens."
+          },
+          "navigationSorting": {
+            "title": "Navegação e ordenação",
+            "description": "Corrigi redirecionamentos incorretos após o cadastro e adicionei uma verificação no front para que a ordem das disciplinas por nível não dependa da ordem que o backend envia. Para isso, precisei entender bem os retornos da API."
+          }
+        }
+      }
+    }
+  },
+  "Projects": {
+    "title": "Projetos",
+    "liveSite": "Site ao vivo",
+    "repository": "Repositório",
+    "previewAlt": "Prévia do projeto {name}",
+    "previewUnavailable": "Imagem de prévia indisponível para {name}",
+    "items": {
+      "vaultis": "SPA que consome a Akabab Superhero API para listar 731 personagens, com catálogo paginado, busca em tempo real, páginas de detalhe e um sistema de recrutamento de equipe.",
+      "devtree": "Vitrine pessoal de uma página com foto, bio e links sociais. Tem modo claro e escuro com persistência via localStorage, identidade visual própria e layout totalmente responsivo.",
+      "auraList": "Aplicação web para organizar tarefas diárias: adicionar, editar, excluir e concluir, classificar por dificuldade e filtrar por status. Salva automaticamente via localStorage, com interface minimalista, escura e responsiva.",
+      "barberClub": "Landing page exemplar para barbearia, feita para apresentar a clientes, com design e código meus. Reúne serviços, equipe, depoimentos e contato numa interface limpa e responsiva.",
+      "projetoCamila": "Meu primeiro projeto: uma landing page criada para simular um cenário real de portfólio web, praticando HTML semântico e CSS com Flexbox."
+    }
+  },
+  "Contact": {
+    "title": "Vamos conversar",
+    "description": "Fale comigo ou acompanhe minhas redes sociais"
   }
 }

@@ -4,8 +4,11 @@ import { motion } from "motion/react";
 import { containerVariants, itemVariants } from "../../animations/variants";
 import { barlow } from "../../fonts";
 import ProjectCards from "./components/ProjectCards";
+import { useTranslations } from "next-intl";
 
 export default function Projects() {
+  const t = useTranslations("Projects");
+
   return (
     <motion.section
       id="projects"
@@ -19,7 +22,7 @@ export default function Projects() {
         variants={itemVariants}
         className={`${barlow.className} mb-10 flex items-end gap-2 text-7xl uppercase text-white sm:text-8xl md:text-9xl lg:text-[156px]`}
       >
-        Projetos
+        {t("title")}
         <span aria-hidden="true" className="mb-4 size-4 bg-purple-700" />
       </motion.h2>
 
