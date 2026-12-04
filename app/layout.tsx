@@ -34,6 +34,9 @@ export async function generateMetadata(): Promise<Metadata> {
       ],
     },
     manifest: "/site.webmanifest",
+    verification: {
+      google: "phsOxknmXayhCdU70ZVJWh0yUebqCxDf9dDACOw7O1Q",
+    },
   };
 }
 
