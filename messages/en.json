@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Caio Lucas | Frontend Developer",
+    "description": "I'm Caio Lucas, a frontend developer. Explore my projects, experience, and skills with React, Next.js, and TypeScript."
+  },
+  "Header": {
+    "links": {
+      "aboutMe": "About me",
+      "about": "About",
+      "experience": "Experience",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "contact": "Get in touch",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "Home": {
+    "title": "Caio Lucas",
+    "role": "frontend developer"
+  },
+  "AboutMe": {
+    "title": {
+      "about": "About",
+      "me": "me"
+    },
+    "text": {
+      "work": "work",
+      "paragraph1": "I'm a Software Engineering student and Frontend Developer. I mainly work with React, Next.js, and TypeScript, building projects and continuously improving my skills in web application development.",
+      "paragraph2": "I'm also part of Anthem, a volunteer career guidance project developed by a scrum team. I contribute to its frontend development and have had the opportunity to collaborate with other developers and different teams, work with integrations and experience the challenges that come with building a project together.",
+      "beyondWork": "beyond work",
+      "paragraph3": "But there's a lot more to me beyond coding! I love drawing, watching anime, playing games, and listening to international music. I also have a creative side: I enjoy reimagining stories I follow and even creating my own.",
+      "paragraph4": "My Christian faith is also an important part of who I am and how I see life. Besides that, I study English, work out at the gym, and sometimes come up with a new project just to keep my mind busy. Basically, I'm always trying to learn something new or discover another interest along the way."
+    },
+    "skillsLabels": {
+      "languages": "languages",
+      "libraries": "libraries",
+      "frameworks": "frameworks",
+      "tools": "tools"
+    }
+  },
+  "Experience": {
+    "title": "Experience",
+    "entries": {
+      "anthem": {
+        "role": "Frontend Developer",
+        "period": "Sep 2026 - Present",
+        "badge": "Volunteer",
+        "description": "After our work with Pipoca Ágil came to an end, the team stayed together and decided to create our own project: a career guidance platform that helps people set goals, make transitions, and find opportunities that match their profiles. I continue to work on the frontend as part of a Scrum team.",
+        "contributionsTitle": "Contributions and learnings",
+        "contributions": {
+          "architecture": {
+            "title": "Feature-based architecture",
+            "description": "I had to think about how to organize a Next.js project so it would be easy to navigate, even for beginners, while still being able to scale. I structured the frontend around features with that goal in mind."
+          },
+          "screensForms": {
+            "title": "Pages and forms",
+            "description": "I built the Home, Sign-up, and Login pages, with form validation using React Hook Form and Zod."
+          },
+          "apiErrors": {
+            "title": "API errors",
+            "description": "While integrating with the backend, I learned where to intercept its errors and created a layer between the interface and the logic so each part has a single responsibility."
+          }
+        }
+      },
+      "pipocaAgil": {
+        "role": "Frontend Developer",
+        "period": "Apr 2026 - Sep 2026",
+        "badge": "Volunteer",
+        "description": "I joined a Scrum team that was already working on a platform with learning paths for different Scrum roles. The contrast with my personal projects, where I make all the decisions, was significant: a codebase with years of history that I hadn't written, and people from other areas involved in the process.",
+        "contributionsTitle": "Contributions and learnings",
+        "contributions": {
+          "angular": {
+            "title": "Learning Angular in a few weeks",
+            "description": "I learned the fundamentals by building on what I already knew from React."
+          },
+          "authenticationSecurity": {
+            "title": "Authentication and security",
+            "description": "I noticed that the login error messages revealed exactly which fields were incorrect, making it possible to find out whether a user existed. I raised this with the team and advocated for generic messages, and the change was adopted. I also built the logout flow while learning how token-based authentication works."
+          },
+          "navigationSorting": {
+            "title": "Navigation and sorting",
+            "description": "I fixed incorrect redirects after sign-up and added a frontend check so the order of subjects by level wouldn't depend on the order returned by the backend. To do that, I needed to understand the API responses in detail."
+          }
+        }
+      }
+    }
+  },
+  "Projects": {
+    "title": "Projects",
+    "liveSite": "Live site",
+    "repository": "Repository",
+    "previewAlt": "Preview of the {name} project",
+    "previewUnavailable": "Preview image unavailable for {name}",
+    "items": {
+      "vaultis": "SPA that consumes the Akabab Superhero API to list 731 characters, with a paginated catalog, real-time search, detail pages, and a team recruitment system.",
+      "devtree": "A personal one-page site with a photo, bio, and social links. It includes light and dark modes with localStorage persistence, a custom visual identity, and a fully responsive layout.",
+      "auraList": "A web app for organizing daily tasks: add, edit, delete, and complete them, sort by difficulty, and filter by status. It saves automatically with localStorage and has a minimalist, dark and responsive interface.",
+      "barberClub": "A sample barbershop landing page I built to present to clients, with design and code by me. It brings together services, a team, testimonials, and contact details in a clean, responsive interface.",
+      "projetoCamila": "My first project: a landing page created to simulate a real-world web portfolio scenario, practicing semantic HTML and CSS with Flexbox."
+    }
+  },
+  "Contact": {
+    "title": "Let's talk",
+    "description": "Get in touch or follow me on social media"
+  }
+}

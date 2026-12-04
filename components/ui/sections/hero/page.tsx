@@ -4,8 +4,10 @@ import { motion } from "motion/react";
 import { containerVariants, itemVariants } from "../../animations/variants";
 import { barlow } from "../../fonts";
 import SocialContainer from "./components/SocialContainer";
+import { useTranslations } from "next-intl";
 
 export default function Hero() {
+  const t = useTranslations("Home");
   return (
     <motion.section
       variants={containerVariants}
@@ -19,14 +21,25 @@ export default function Hero() {
           variants={itemVariants}
           className={`${barlow.className} uppercase flex flex-col text-center gap-5`}
         >
-          <span className="flex flex-col sm:flex-row items-center justify-center gap-x-[0.25em] text-[clamp(8rem,15vw,17.1875rem)] leading-[0.85]">
-            <span>Caio</span>
-            <span>Lucas</span>
+          <span className=" text-[clamp(8rem,15vw,17.1875rem)] leading-[0.85]">
+            {t("title")}
           </span>
 
           <span className="flex flex-wrap justify-center items-center gap-x-[0.25em] text-[clamp(3rem,6.1vw,6.9375rem)] leading-[0.95] text-zinc-800">
-            <span>Desenvolvedor</span>
-            <span className="text-purple-700">Front-end</span>
+            <span
+              className={
+                t("role").split(" ")[0] === "frontend" ? "text-purple-700" : ""
+              }
+            >
+              {t("role").split(" ")[0]}
+            </span>
+            <span
+              className={
+                t("role").split(" ")[1] === "frontend" ? "text-purple-700" : ""
+              }
+            >
+              {t("role").split(" ")[1]}
+            </span>
           </span>
         </motion.h1>
       </div>

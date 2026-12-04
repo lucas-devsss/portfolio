@@ -1,28 +1,36 @@
 export interface HeaderNavigationLink {
   href: string;
-  name: string;
-  menuName: string;
+  labelKey:
+    | "links.aboutMe"
+    | "links.experience"
+    | "links.projects"
+    | "links.contact";
+  menuLabelKey:
+    | "links.about"
+    | "links.experience"
+    | "links.projects"
+    | "links.contact";
 }
 
 export const headerNavigationLinks: HeaderNavigationLink[] = [
   {
     href: "#about-me",
-    name: "Sobre mim",
-    menuName: "Sobre",
+    labelKey: "links.aboutMe",
+    menuLabelKey: "links.about",
   },
   {
     href: "#experience",
-    name: "Experiência",
-    menuName: "Experiência",
+    labelKey: "links.experience",
+    menuLabelKey: "links.experience",
   },
   {
     href: "#projects",
-    name: "Projetos",
-    menuName: "Projetos",
+    labelKey: "links.projects",
+    menuLabelKey: "links.projects",
   },
   {
     href: "#contact",
-    name: "Contato",
-    menuName: "Contato",
+    labelKey: "links.contact",
+    menuLabelKey: "links.contact",
   },
 ];

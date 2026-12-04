@@ -9,11 +9,12 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { useTranslations } from "next-intl";
 
 export interface Project {
+  id: string;
   name: string;
   image: string | null;
-  description: string;
   techs: string[];
   preview: string | null;
   repository: string | null;
@@ -21,14 +22,25 @@ export interface Project {
 
 interface ProjectCardProps {
   project: Project;
+  description: string;
 }
 
-export default function ProjectCard({ project }: ProjectCardProps) {
+export default function ProjectCard({
+  project,
+  description,
+}: ProjectCardProps) {
+  const t = useTranslations("Projects");
   const links = [
-    { label: "Site ao vivo", href: project.preview },
-    { label: "Repositório", href: project.repository },
-  ].filter((link): link is { label: string; href: string } =>
-    Boolean(link.href),
+    { key: "liveSite", label: t("liveSite"), href: project.preview },
+    { key: "repository", label: t("repository"), href: project.repository },
+  ].filter(
+    (
+      link,
+    ): link is {
+      key: "liveSite" | "repository";
+      label: string;
+      href: string;
+    } => Boolean(link.href),
   );
 
   return (
@@ -40,12 +52,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             className="mb-7 aspect-16/10 rounded-2xl border-2 border-[#26262e] object-cover object-top"
             width={1905}
             height={880}
-            alt={`Prévia do projeto ${project.name}`}
+            alt={t("previewAlt", { name: project.name })}
           />
         ) : (
           <div
             role="img"
-            aria-label={`Imagem de prévia indisponível para ${project.name}`}
+            aria-label={t("previewUnavailable", { name: project.name })}
             className="mb-7 flex aspect-16/10 items-center justify-center rounded-2xl border-2 border-[#26262e] bg-zinc-900"
           >
             <span className={`${barlow.className} text-3xl text-zinc-600`}>
@@ -62,7 +74,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <CardDescription
           className={`${poppins300.className} mb-5 text-base leading-[1.6] text-zinc-300`}
         >
-          {project.description}
+          {description}
         </CardDescription>
 
         <div className="flex flex-wrap gap-x-2 gap-y-3 mt-auto ">
@@ -79,13 +91,13 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
       {links.length > 0 && (
         <CardFooter className="flex gap-4 min-h-11 items-center rounded-none border-t-zinc-800 bg-transparent py-6 ">
-          {links.map(({ label, href }) => (
+          {links.map(({ key, label, href }) => (
             <a
-              key={label}
+              key={key}
               href={href}
               target="_blank"
               rel="noreferrer"
-              className={`${poppins400.className} group flex items-center gap-1 border-b border-transparent text-sm text-zinc-100 transition-all hover:border-b-zinc-100 ${label === "Repositório" ? "text-zinc-400 hover:text-zinc-100" : ""}`}
+              className={`${poppins400.className} group flex items-center gap-1 border-b border-transparent text-sm text-zinc-100 transition-all hover:border-b-zinc-100               ${key === "repository" ? "text-zinc-400 hover:text-zinc-100" : ""}`}
             >
               {label}
               <ArrowUpRight
