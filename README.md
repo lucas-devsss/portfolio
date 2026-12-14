@@ -3,16 +3,12 @@
 <div align="center">
   <h1 align="center">Portfolio</h1>
 
-  <p align="center">
-    My personal portfolio, built to show who I am, what I build and how I think about frontend.
-    <br />
-    <!-- After deploying, uncomment the line below and replace the URL -->
-    <!-- <a href="https://your-portfolio.com"><strong>View live site »</strong></a> -->
-  </p>
 
   <p align="center">
-    <!-- After deploying, change to: status-live-success -->
-    <img src="https://img.shields.io/badge/status-MVP%20complete-success?style=for-the-badge" alt="Status: MVP complete" />
+    <img src="https://img.shields.io/badge/status-complete-success?style=for-the-badge" alt="Status: MVP complete" />
+    <a href="https://lucas-devsss.vercel.app/">
+  <img src="https://img.shields.io/badge/deploy-live-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site" />
+</a>
   </p>
 
   <h3>Built with</h3>
@@ -42,7 +38,7 @@
 
 ## About
 
-My personal portfolio, where I present my work, skills and experience as a frontend developer. The core version is finished and the next steps (deploy, internationalization, SEO and a services page) are listed in the [Roadmap](#roadmap).
+ My personal portfolio, where I present my projects, skills and experience as a frontend developer. It is bilingual (Portuguese and English), fully responsive and optimized for SEO.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
