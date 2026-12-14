@@ -3,12 +3,11 @@
 <div align="center">
   <h1 align="center">Portfolio</h1>
 
-
   <p align="center">
-    <img src="https://img.shields.io/badge/status-complete-success?style=for-the-badge" alt="Status: MVP complete" />
+    <img src="https://img.shields.io/badge/status-complete-success?style=for-the-badge" alt="Status: complete" />
     <a href="https://lucas-devsss.vercel.app/">
-  <img src="https://img.shields.io/badge/deploy-live-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site" />
-</a>
+      <img src="https://img.shields.io/badge/deploy-live-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site" />
+    </a>
   </p>
 
   <h3>Built with</h3>
@@ -38,15 +37,13 @@
 
 ## About
 
- My personal portfolio, where I present my projects, skills and experience as a frontend developer. It is bilingual (Portuguese and English), fully responsive and optimized for SEO.
+My personal portfolio, where I present my projects, skills and experience as a frontend developer. It is bilingual (Portuguese and English), fully responsive and optimized for SEO.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Preview
 
-<!-- Add a screenshot, GIF or short video of the site here -->
-
-![Portfolio preview](./docs/images/preview.png)
+https://github.com/user-attachments/assets/c72b9f9f-6b92-49ce-91cd-5f207f585557
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -58,8 +55,6 @@
 - [x] Experience
 - [x] Projects
 - [x] Contact
-
-Fully responsive, with accessibility improvements applied.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -73,16 +68,17 @@ Fully responsive, with accessibility improvements applied.
 | shadcn/ui | Base components |
 | Motion | Animations and transitions |
 | Lucide React / Tabler Icons | Icons |
-| Next-intl | i18n | 
+| next-intl | Internationalization (i18n) |
 | Vercel Analytics | Website analytics |
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Getting Started
 
 ```sh
 # Clone the repository
-git clone https://github.com/[your github_username]/portfolio
-cd repo_name
+git clone https://github.com/lucas-devsss/portfolio.git
+cd portfolio
 
 # Install dependencies
 pnpm install
@@ -100,7 +96,6 @@ Then open [http://localhost:3000](http://localhost:3000).
 **Next up**
 
 - [ ] Add a Services page
-
 
 <details>
 <summary>Completed in v1.0</summary>
@@ -127,6 +122,6 @@ Then open [http://localhost:3000](http://localhost:3000).
 - LinkedIn: [linkedin.com/in/lucas-devsss](https://www.linkedin.com/in/lucas-devsss/)
 - GitHub: [@lucas-devsss](https://github.com/lucas-devsss)
 - Instagram: [@lucas.devss](https://www.instagram.com/lucas.devss/)
-- Portfolio: [lucas-devsss.vercel.app/](https://lucas-devsss.vercel.app/)
+- Portfolio: [lucas-devsss.vercel.app](https://lucas-devsss.vercel.app/)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
